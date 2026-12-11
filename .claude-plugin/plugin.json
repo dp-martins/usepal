@@ -1,0 +1,6 @@
+{
+  "name": "usepal",
+  "version": "0.1.0",
+  "description": "A right-aligned, color-coded usage bar for Claude Code: context, 5-hour and weekly limits",
+  "types": "./types/index.d.ts"
+}

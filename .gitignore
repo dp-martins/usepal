@@ -1,0 +1,19 @@
+# Secrets: never commit these
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*credentials*.json
+*secret*
+.credentials.json
+.npmrc
+.pypirc
+
+# Local noise
+*.log
+.DS_Store
+node_modules/

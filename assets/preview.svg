@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="170" viewBox="0 0 900 170">
+<rect width="900" height="170" rx="12" fill="#111827"/>
+<circle cx="24" cy="22" r="6" fill="#ef4444"/><circle cx="44" cy="22" r="6" fill="#eab308"/><circle cx="64" cy="22" r="6" fill="#22c55e"/>
+<rect x="20" y="52" width="860" height="40" rx="8" fill="none" stroke="#374151"/>
+<text x="36" y="77" fill="#9ca3af" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15">&gt; </text>
+<rect x="54" y="64" width="9" height="17" fill="#e5e7eb"/>
+<text x="245.6" y="128" fill="#e5e7eb" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" xml:space="preserve">Opus 5.5</text>
+<text x="318.0" y="128" fill="#4b5563" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" xml:space="preserve"> │ </text>
+<text x="345.1" y="128" fill="#9ca3af" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" xml:space="preserve">ctx </text>
+<rect x="381.3" y="117" width="64" height="12" rx="3" fill="#374151"/>
+<rect x="381.3" y="117" width="11.5" height="12" rx="3" fill="#22c55e"/>
+<text x="445.3" y="128" fill="#22c55e" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" xml:space="preserve"> 18%</text>
+<text x="481.5" y="128" fill="#4b5563" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" xml:space="preserve"> │ </text>
+<text x="508.7" y="128" fill="#9ca3af" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" xml:space="preserve">5h </text>
+<rect x="535.8" y="117" width="64" height="12" rx="3" fill="#374151"/>
+<rect x="535.8" y="117" width="36.5" height="12" rx="3" fill="#eab308"/>
+<text x="599.8" y="128" fill="#eab308" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" xml:space="preserve"> 57%</text>
+<text x="636.0" y="128" fill="#9ca3af" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" xml:space="preserve"> ↻14:30</text>
+<text x="699.4" y="128" fill="#4b5563" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" xml:space="preserve"> │ </text>
+<text x="726.5" y="128" fill="#9ca3af" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" xml:space="preserve">week </text>
+<rect x="771.8" y="117" width="64" height="12" rx="3" fill="#374151"/>
+<rect x="771.8" y="117" width="46.1" height="12" rx="3" fill="#f97316"/>
+<text x="835.8" y="128" fill="#f97316" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" xml:space="preserve"> 72%</text>
+</svg>

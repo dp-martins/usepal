@@ -1,0 +1,5 @@
+{
+  "name": "usepal",
+  "owner": { "name": "usepal contributors" },
+  "plugins": [{ "name": "usepal", "source": "./" }]
+}

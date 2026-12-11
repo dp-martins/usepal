@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="70" viewBox="0 0 900 70">
+<rect x="20.0" y="10" width="340.0" height="22" rx="5" fill="#22c55e"/>
+<text x="190.0" y="56" text-anchor="middle" fill="#6b7280" font-family="ui-sans-serif,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14">0–39%</text>
+<rect x="364.0" y="10" width="82.0" height="22" rx="5" fill="#3b82f6"/>
+<text x="405.0" y="56" text-anchor="middle" fill="#6b7280" font-family="ui-sans-serif,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14">40–49%</text>
+<rect x="450.0" y="10" width="125.0" height="22" rx="5" fill="#eab308"/>
+<text x="512.5" y="56" text-anchor="middle" fill="#6b7280" font-family="ui-sans-serif,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14">50–64%</text>
+<rect x="579.0" y="10" width="168.0" height="22" rx="5" fill="#f97316"/>
+<text x="663.0" y="56" text-anchor="middle" fill="#6b7280" font-family="ui-sans-serif,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14">65–84%</text>
+<rect x="751.0" y="10" width="125.0" height="22" rx="5" fill="#ef4444"/>
+<text x="813.5" y="56" text-anchor="middle" fill="#6b7280" font-family="ui-sans-serif,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14">85–100%</text>
+</svg>
